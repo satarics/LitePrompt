@@ -1,0 +1,5 @@
+# ИНСТРУКЦИЯ
+{{MODULES_BLOCK}}
+
+# ЗАПРОС
+{{USER_QUERY}}

@@ -1,0 +1,5 @@
+# modules.list
+testdata/modules/task_basic.md
+testdata/modules/format_json.md
+testdata/modules/style_brief.md
+# testdata/modules/inactive.md  # закомментировано — не включается
